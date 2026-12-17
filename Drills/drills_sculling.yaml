@@ -45,14 +45,15 @@ drills:
     abc_type: A
     purpose_zh: "浮力棒輔助頭朝下窄Y划水，感覺手腕和前臂的精細水感"
     how_to:
-      - "夾浮棒在大腿高處、完全不踢水，面朝下撥水"
-      - "幅度比寬Y窄很多：手臂打直，只用手掌與手腕在前方撥到肩膀外側的窄「Y」"
-      - "需要時換氣；戴呼吸管有助專注於撥水與身體線"
+      - "裝備與起始：把 pull buoy（浮筒）夾在兩大腿間、位置偏高（靠近大腿根）；面朝下漂在水面，雙臂向前伸直、兩手併攏在頭前（和 Sc1 的起始一樣）。完全不踢腿。"
+      - "動作：手臂始終伸直，只用手掌和手腕在前方做小幅度的撥水（scull：手在水裡小幅度向外、向內來回掃動，每一下都要感覺手掌壓著水）。"
+      - "撥水的幅度很窄：向外只撥到肩膀外側，形成一個窄的「Y」（和 Sc1 的寬 Y 比，窄很多），然後收回。"
+      - "換氣：有機會就換氣；戴呼吸管可以不用換氣，專心在撥水和身體線上。"
     perception_goal: "手臂伸直，只有手腕和手在動；感覺水壓在手和前臂上"
     success_signal: "身體向前移動；不是用整條手臂划水"
     failure_signal: "手臂整體在做大動作；感覺不到精細水壓"
     deficiency_fixes: []
-    source: "There's a Drill for That"
+    source: "There's a Drill for That；起始姿勢（雙手併攏在頭前）依同書 Sc1"
     source_ids: [src.theres-a-drill-for-that]
     body_position: prone
     constraints: [no_kick, tension_held]
@@ -74,14 +75,15 @@ drills:
     abc_type: A
     purpose_zh: "頭抬出水面的划水，感覺手位置更深時的前臂水壓"
     how_to:
-      - "同Sc2的窄幅撥水，但把頭（下巴）抬出水面"
-      - "手可能會稍微下沉一點，沒關係"
-      - "眼睛看向池末、不看池底，前臂會很有感"
+      - "裝備與起始：和 Sc2 一樣——pull buoy（浮筒）夾在兩大腿間偏高處，完全不踢腿；面朝下漂著，雙臂向前伸直、兩手併攏在頭前。"
+      - "動作：做和 Sc2 一樣的窄幅撥水（手臂伸直，只用手掌和手腕在前方小幅向外、向內掃動，向外撥到肩膀外側的窄 Y），但這次把頭（下巴）抬出水面。"
+      - "眼睛看向池子的另一端，不要看池底。這會讓你的手稍微沉得比較深，沒關係；前臂會很吃力。"
+      - "換氣：頭本來就在水面上，正常呼吸即可。"
     perception_goal: "視線看向池端；感覺前臂更用力做功"
     success_signal: "抬頭時仍能前進；感覺前臂承受更多水壓"
     failure_signal: "抬頭時幾乎無法前進"
     deficiency_fixes: []
-    source: "There's a Drill for That"
+    source: "There's a Drill for That；起始姿勢依同書 Sc2，換氣為本庫補寫，原書未寫"
     source_ids: [src.theres-a-drill-for-that]
     body_position: prone
     constraints: [no_kick, tension_held]
@@ -103,14 +105,14 @@ drills:
     abc_type: A
     purpose_zh: "肘部固定，只用前臂手腕做雨刷動作，感覺蛙蝶式外划到內划的轉換"
     how_to:
-      - "面朝下、夾浮棒，眼睛看池底，上臂（肩到肘）在頭部兩側、手指朝池底"
-      - "用手掌與前臂內外撥水，像雨刷一樣，其餘手臂保持不動、手肘相對固定"
-      - "靠前臂與手掌驅動自己前進"
+      - "裝備與起始：pull buoy（浮筒）夾在兩大腿間，面朝下漂在水面，眼睛看池底。上臂（肩膀到手肘那一段）放在頭的兩側、不動；手肘彎起來，前臂向下垂，手指朝池底。"
+      - "動作：像汽車的雨刷一樣——手肘當軸心，前臂和手掌向外、向內來回掃動；上臂和手肘保持不動，只用前臂和手掌擺動，驅動自己前進。"
+      - "換氣：有機會就換氣，或戴呼吸管。"
     perception_goal: "肘部靜止；感覺前臂和手在做一個向內掃的動作；有方向感的水壓"
     success_signal: "能感覺到外到內的水壓方向變化"
     failure_signal: "肘部跟著動；感覺只是在隨便划水"
     deficiency_fixes: []
-    source: "There's a Drill for That"
+    source: "There's a Drill for That；換氣為本庫補寫，原書未寫"
     source_ids: [src.theres-a-drill-for-that]
     body_position: prone
     constraints: [no_kick]
@@ -132,14 +134,16 @@ drills:
     abc_type: A
     purpose_zh: "頭抬出水面的雨刷划水，模擬蛙式換氣時的手部位置和水壓"
     how_to:
-      - "同Sc4，但這次把下巴留在水面上、眼睛保持約45度（看不到池末）"
-      - "用手掌與前臂內外撥水，手肘保持相對固定"
-      - "難度更高，但接近真實蛙式動作，幫助發展內撥"
+      - "裝備與起始：和 Sc4 一樣——pull buoy（浮筒）夾在兩大腿間，面朝下漂著，上臂在頭的兩側不動，手肘彎起、前臂向下垂、手指朝池底。"
+      - "不同的地方：這次把下巴留在水面上，眼睛保持約 45 度往前看（看起來要看不到池子的另一端）。"
+      - "動作：和 Sc4 一樣，以手肘為軸，用前臂和手掌向外、向內來回掃動，手肘保持相對固定。"
+      - "這樣比較吃力，但很接近蛙式實際的動作，能幫你練到內掃的力量。"
+      - "換氣：下巴在水面上，嘴巴已經能吸到空氣，正常呼吸即可。"
     perception_goal: "視線45度；感覺前臂更深的工作角度；接近蛙式換氣時的真實感"
     success_signal: "比Sc4更費力但感覺更接近實際蛙式划手"
     failure_signal: "感覺比Sc4容易（代表沒有在加大工作角度）"
     deficiency_fixes: []
-    source: "There's a Drill for That"
+    source: "There's a Drill for That；起始姿勢依同書 Sc4，換氣為本庫補寫，原書未寫"
     source_ids: [src.theres-a-drill-for-that]
     body_position: prone
     constraints: [no_kick, tension_held]
@@ -190,14 +194,14 @@ drills:
     abc_type: A
     purpose_zh: "手在髖部兩側小幅划水，感覺拉水末段（出水前）的水感"
     how_to:
-      - "面朝下、夾浮棒、戴呼吸管"
-      - "雙手放在臀部旁，只用手掌撥水"
-      - "手移動幅度很小，只有幾公分"
+      - "裝備與起始：夾 pull buoy（浮筒）、戴呼吸管，面朝下漂在水面；兩手放在身體兩側、貼近髖部。"
+      - "動作：只用手掌，在髖部旁小幅度撥水（scull：手在水裡向外、向內來回掃動，每一下都要感覺手掌壓著水）；手移動的範圍很小，大約只有幾吋（約 5 公分）。"
+      - "腿不踢；戴呼吸管，不需要換氣，專心感覺手掌上的水壓。"
     perception_goal: "手在髖部感覺細微的水壓；感覺出水前的最後推力"
     success_signal: "小動作也能感覺到水壓差異"
     failure_signal: "感覺不到任何水壓"
     deficiency_fixes: []
-    source: "There's a Drill for That"
+    source: "There's a Drill for That；腿不踢為本庫補寫，原書未寫"
     source_ids: [src.theres-a-drill-for-that]
     body_position: prone
     constraints: [no_kick, tension_held]
@@ -249,14 +253,15 @@ drills:
     abc_type: A
     purpose_zh: "單臂划水，感覺弱側的水感差異，訓練身體控制不依靠雙臂平衡"
     how_to:
-      - "與Sc2同樣的撥水動作，但只用單手，面朝下、夾浮棒，另一手放身側"
-      - "（可戴呼吸管）"
-      - "訓練前臂與手掌力量，模擬蛙式與蝶式前端的位置"
+      - "裝備與起始：夾 pull buoy（浮筒）、完全不踢腿，面朝下漂在水面；一隻手向前伸直（做撥水），另一隻手放在身體側邊。可以戴呼吸管。"
+      - "動作：用做撥水的那隻手，做和 Sc2 一樣的窄幅撥水（手臂伸直，只用手掌和手腕在前方小幅向外、向內掃動，向外撥到肩膀外側的窄 Y）。"
+      - "這樣可以練前臂和手的力量，並模擬蛙式、蝶式一開始手在身前的位置。"
+      - "換氣：有機會就換氣，或戴呼吸管。"
     perception_goal: "單臂划水時感覺身體保持平衡不歪斜；弱側感覺清楚"
     success_signal: "單臂也能保持直線前進"
     failure_signal: "單臂時身體明顯歪向划水側"
     deficiency_fixes: []
-    source: "There's a Drill for That"
+    source: "There's a Drill for That；動作依同書 Sc2，換氣為本庫補寫，原書未寫"
     source_ids: [src.theres-a-drill-for-that]
     body_position: prone
     constraints: [no_kick, single_arm]
@@ -278,9 +283,10 @@ drills:
     abc_type: A
     purpose_zh: "仰面手在頭後方做小划水，訓練背闊肌和前臂，模擬仰式入水捕水位置"
     how_to:
-      - "仰躺、臉朝上、腳朝想去的方向"
-      - "雙臂上舉到頭後方，在頭後做小幅撥水"
-      - "盡量讓頸部肌肉不要繃緊"
+      - "起始：仰躺在水面，臉朝上，腳朝你要前進的方向（腳先行）。"
+      - "雙臂舉到頭後方（頭上方），在頭後方做小幅度的撥水（scull：手在水裡小幅度向外、向內來回掃動）。"
+      - "盡量不要讓脖子的肌肉繃緊。"
+      - "這條很難；會用到背闊肌（背部兩側的大塊肌肉）和前臂。換氣：臉朝上，正常呼吸即可。"
     perception_goal: "頭後方的小划水動作感覺到背闊肌和前臂在做功"
     success_signal: "身體能向前移動；感覺到背闊肌啟動"
     failure_signal: "完全感覺不到用力點；頸部緊繃"
@@ -340,15 +346,15 @@ drills:
     abc_type: A
     purpose_zh: "水下做寬 Y 划水試圖「懸停」（不上浮不下沉），這是捕水力量的精確測試"
     how_to:
-      - "深吸一口氣下潛到約 1.5 公尺深，俯臥水下"
-      - "雙臂前伸做 Sc1 寬 Y 撥水，目標是讓身體停在那個深度（不浮不沉）"
-      - "做 10–15 秒一組，回水面換氣 30 秒再重複"
-      - "做 4 組；在水深足夠下潛 1.5 公尺的區域、有同伴在水面監看；下潛前一口正常深吸氣，不刻意過度換氣，想換氣就上浮，不延長閉氣"
+      - "起始：先在水面正常吸一口氣（不要刻意過度換氣），潛到約 1.5 公尺深，俯臥在水下，雙臂向前伸、兩手併攏在頭前。"
+      - "動作：做 Sc1 的寬 Y 撥水——兩手同時向兩側往外撥，撥到寬 Y（兩臂在前方張開成 Y 字、兩手比肩膀更寬）後立刻收回頭前正中央，連續重複；目標是靠撥水的力量讓身體停在那個深度，不浮起來也不下沉（這就是「懸停」）。"
+      - "做 10 到 15 秒為一組，回水面換氣 30 秒，再做下一組；共 4 組。"
+      - "安全：只在水深足夠下潛 1.5 公尺的區域做，有同伴在水面看著你；感覺要換氣就上浮，不要硬撐延長閉氣。"
     perception_goal: "懸停代表撥水的力量恰好抵消浮力，是捕水效率的客觀標尺"
     success_signal: "能維持深度 10 秒以上不浮"
     failure_signal: "立刻上浮（撥水沒抓到水）"
     deficiency_fixes: []
-    source: "通行的水下懸停撥水練習形式；本庫未取得可定位的單篇出處"
+    source: "通行的水下懸停撥水練習形式；本庫未取得可定位的單篇出處；寬 Y 動作依 There's a Drill for That Sc1 補寫"
     body_position: underwater
     constraints: [no_kick, no_breath]
     movement_pattern: static
