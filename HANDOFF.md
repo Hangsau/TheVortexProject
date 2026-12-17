@@ -4,6 +4,15 @@
 
 ---
 
+## 當前狀態（2026-12-17，drill 做法改寫成照著做得出來）
+
+- 起因：使用者說有些 drill「看著也不明白怎麼做」。逐條診斷 231 條：清楚 99、需補 120、看不懂 12。主因是 Lepinski《There's a Drill for That》原書本來就只寫一兩段比喻；其次是翻譯錯誤（toes pointed 譯成「腳趾下壓」、lane line 譯成「水線」、Sc1「輕打腳」譯成「不踢水」等）。原書沒有動作示意圖。
+- 三批改寫：3b1ddda（試改 28）、a25e05d（自由式／仰式／搖櫓／水下海豚腿 43）、a55db35（蛙式／蝶式／出發轉身／開放水域 71）。每條 how_to 依序寫起始姿勢、一趟怎麼做、換氣、重點感覺；行話就地白話；Lepinski 條目逐條對原文。原書沒寫的步驟先找 Hall & Murphy、Riewald & Rodeo、Sheaff；找不到的在 source 註明「本庫補寫」。equipment 只標必要器材，原書說「可以穿」的改寫進 how_to（Fr18、Br8、Fl9、ST10、ST20）。刪 BkEL1 查無出處的 6×50 課表。
+- validate 0 ERROR。swim-coach 已同步（adfd598）。
+
+**待決（問過使用者，未回）**：下列既有數字查不到出處，暫留未刪——FrEC1、FrSt1、FrEL3（8×50）、FrEL4（4×25）、BkPad1、BkCL1、ScUW1、UDK2、UDK4、STEL1、ST7、ST8、ST10、Fl32、FlPad1、BrPad1、BrEC1、Br36。若不是使用者訂的，照「沒依據不寫數字」刪。
+**讀法是推的（原書講不清楚）**：Bk17 的 45 度＝手臂角度、Br17「踢進身體線」、Fl14 水下回臂、OW8 外側手、FrEL6（原書只有名稱）、Br14 手肘高於手（撐池邊讀不通，保留原文說法）、Br28、ST9、ST24、Fl32、OW10。
+
 ## 當前狀態（2026-11-23，Sheaff《A Constraints-Led Approach to Swim Coaching》收錄）
 
 - 來源 `src.sheaff-2023-cla-swim-coaching`（書，ISBN 9781003154945）。書的內容全部 🟠＋observation_basis（作者本人的大學泳隊教練經驗，無前後量測；不外推初學、兒童學習階段、恐水、自由潛水）。整理稿、圖片轉錄、對照表與複檢在 `C:\claudehome\resources\notes\sheaff-cla\`（本機、不進 repo，避免版權問題）；計畫書 `VORTEX_IMPLEMENTATION_PLAN.md`。
