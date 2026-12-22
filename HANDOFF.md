@@ -20,7 +20,7 @@
 - 內容：第三冊加器材、動機／意象／自我對話、划頻划距、高地；第一冊加示範與回饋（s10）。更早加的有比賽當天、吃喝與補充品、不同處境、眼耳皮膚、太熱的時候、混合式、練歪的口令、不同階段、打水。
 - 分歧 #1–44 全部有判定，頁面已照改（第五冊除外）。先看 `C:\claudehome\resources\notes\vortex-v2-internal\分歧整理_白話版.md`，依據在同處 `分歧研究\` A～E 檔。
 - 使用者決定「拿掉數字」：15 條練習的組數次數、進下一階段的打水距離，新舊版都改成看動作品質。
-- 舊版（canonical／Instructional／Bridge／Technica）同源錯誤已改並上站：仰轉蛙時間、規則與四種轉法，蝶式第二踢，蛙式蹬腿時機，前臂，膝角，水下速度，減量，補水，氯刺激。新增傷害條目 `exertional-heat-exhaustion`、`exertional-heat-stroke`。
+- 舊版（canonical／Instructional／Bridge／Technica）同源錯誤已改並上站：仰轉蛙時間、規則與四種轉法，蝶式推水踢，蛙式蹬腿時機，前臂，膝角，水下速度，減量，補水，氯刺激。新增傷害條目 `exertional-heat-exhaustion`、`exertional-heat-stroke`。
 - 驗證：validate 0 ERROR、測試 263 過、v2 250 節點 0 ERROR、13 頁在 1280 與 390 寬度無錯誤。手機實機沒測。
 
 **蝶式兩踢：全站不編號，只用「入水踢」「推水踢」（2026-12-22 使用者：「全部統一吧」）**
@@ -38,7 +38,7 @@
 
 1. 使用者驗收：第三、一、四冊，再來四式與出發轉身。第五冊部分練習說明太術語，等他回來看時一起改。
 2. 「從零開始」缺 5 處教學做法，要使用者提供：站起來的分解、仰漂翻身站起、第一次換氣加划手、過關標準、扶人手法。草稿 `C:\claudehome\resources\notes\vortex-v2-internal\草稿_從零開始.md`。
-3. 改 v2 的流程（在 `v2/` 下）：改 YAML → `python tools/export_v1_compat.py` → `python tools/build_home_search.py` → `python tools/validate_v2.py`；第五冊練習區由 `Drills/*.yaml` 經 `python tools/build_reference_book.py` 產生，不手改。
+3. 改 v2 的流程（在 `v2/` 下）：改 YAML → `python tools/export_v1_compat.py` → `python tools/build_home_search.py` → `python tools/validate_v2.py`；第五冊練習區由 `Drills/*.yaml` 經 `python tools/build_reference_book.py` 產生，不手改。改完跑 `python v2/tools/check_pages.py`（13 頁兩種寬度，約 20 秒，只印 done 就是沒問題），再用 `bash v2/tools/backup_local.sh "訊息"` 存到本機分支 `v2-local-backup`（v2 不在 master，不跑就沒有備份）。
 4. 還分不出來的：前臂佔幾成、自由式累了先壞哪裡、耳塞與滴劑、蝶式兩踢誰大。有新研究再改。
 
 ## 當前狀態（2026-12-17，drill 做法改寫成照著做得出來）
