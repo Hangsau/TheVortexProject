@@ -22,7 +22,7 @@ source_repos:
 # ── 列：感知發展層級（L0-L6 序列，非技術難度序列）──
 levels:
   - {key: pre, name_zh: 前置, perception: 感覺阻力存在，但未與動作連結, quant_ref: 漂行 > 體長}
-  - {key: L2, name_zh: L2,   perception: 推進感萌芽：動作開始讓身體前進, quant_ref: 浮板踢 15m 不停頓}
+  - {key: L2, name_zh: L2,   perception: 推進感萌芽：動作開始讓身體前進, quant_ref: 浮板踢能一直往前、中間不用停}
   - {key: L3, name_zh: L3,   perception: 水感出現但不穩定：偶爾抓到，下一趟又消失, quant_ref: SWOLF 45-60（自由式 25 m 參考值，與 water-sense-levels 自由式一致；各泳式級距不同，見該檔）}
   - {key: L4, name_zh: L4,   perception: 壓力下感知維持不住：技術開始崩潰, quant_ref: SWOLF 40-50（自由式 25 m 參考值，與 water-sense-levels 自由式一致；各泳式級距不同，見該檔）；高速不超過 +8}
   - {key: L5, name_zh: L5,   perception: 感知自動化過渡：高速下開始穩定, quant_ref: SWOLF 35-45（自由式 25 m 參考值，與 water-sense-levels 自由式一致；各泳式級距不同，見該檔）；拳頭游差距 < 10%}
@@ -60,7 +60,7 @@ indicators:
     public:
       indicator: 浮板踢水穩定前進；手部能撐起換氣（蛙）/ 前臂感覺水壓（自蝶）/ 上踢有感知（仰）
       framework_state: 推進感萌芽：動作開始讓身體前進
-      quant_ref: 浮板踢 15m 不停頓
+      quant_ref: 浮板踢能一直往前、中間不用停
       evidence:
         - {certainty: 🔵, text: 框架設計邏輯, source: ''}
     diagnostic:
