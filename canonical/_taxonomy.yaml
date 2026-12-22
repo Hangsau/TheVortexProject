@@ -647,7 +647,7 @@ movement_phase_registry:
         label_zh: "入水停頓"
       - key: first-kick
         phase_model: descriptive
-        label_zh: "第一踢"
+        label_zh: "入水踢"
       - key: arm-outsweep
         phase_model: descriptive
         label_zh: "外划"
@@ -665,7 +665,7 @@ movement_phase_registry:
         label_zh: "出水"
       - key: second-kick
         phase_model: descriptive
-        label_zh: "第二踢"
+        label_zh: "推水踢"
       - key: aerial-recovery
         phase_model: descriptive
         label_zh: "空中恢復"

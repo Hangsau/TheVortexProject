@@ -552,7 +552,7 @@
 | prob.fly.deep-entry | fly | entry | 手入水後往深處壓，肘部也跟著下沉 |
 | prob.fly.narrow-entry | fly | entry | 雙手靠近額頭或中線入水，捕水前又向外找位置 |
 | prob.fly.lateral-pull | fly | pull | 水下划手大幅左右繞，向後推進被打斷 |
-| prob.fly.late-second-kick | fly | timing | 手臂已離水才做第二踢，回臂失去銜接 |
+| prob.fly.late-second-kick | fly | timing | 手臂已離水才做推水踢，回臂失去銜接 |
 | prob.fly.excess-kick | fly | kick | 兩次踢腿都做得很大，前進伴隨明顯上下跳動 |
 | prob.fly.waist-hinge | fly | undulation | 腰部反覆折彎，胸到腳的波動接不起來 |
 | prob.fly.fatigue-catch | fly | pull | 疲勞後捕水肘下沉，手臂回位越來越困難 |
@@ -625,12 +625,12 @@
 | breast.move.10 | breast | 連鎖觸發 | 每個動作製造下一個的條件 |
 | breast.move.11 | breast | 波動（俯衝角度） | 角度對了升力自然出現 |
 | fly.move.1 | fly | 波動啟動（壓胸起波） | 胸骨下壓，能量傳到腳 |
-| fly.move.2 | fly | 第一踢（入水踢） | 手入水同時踢，啟動波動 |
+| fly.move.2 | fly | 入水踢 | 手入水同時踢，啟動波動 |
 | fly.move.3 | fly | 外划定位 | 輕展開到捕水位置 |
 | fly.move.4 | fly | 捕水 EVF（高肘） | 高肘抓水，前臂面向後 |
 | fly.move.5 | fly | 內划爆發（主推進） | 前臂面推水爆發 |
 | fly.move.6 | fly | 出水（推完了） | 手推到水壓消失即出水 |
-| fly.move.7 | fly | 第二踢（髖提升、手臂發射） | 踢下去，手臂被彈出 |
+| fly.move.7 | fly | 推水踢（髖提升、手臂發射） | 踢下去，手臂被彈出 |
 | fly.move.8 | fly | 呼吸時序（下巴向前） | 下巴向前，不向上 |
 | fly.move.9 | fly | 空中恢復（Recovery） | 低位飛過，入水受控停頓 |
 | udk.move.1 | udk | 流線型就位 | 推蹬後身體鎖成箭 |
@@ -674,7 +674,7 @@
 | common.pre.resistance | common | pre | 阻力感知 | 靜止漂浮距離可量測；緊鬆身體有明顯差異 |
 | common.L2.propulsion | common | L2 | 推進萌芽 | 浮板踢水穩定前進；手部能撐起換氣（蛙）/ 前臂感覺水壓（自蝶）/ 上踢有感知（仰） |
 | common.L3.watersense | common | L3 | 水感萌芽 | 捕水有前臂壓力感（自蝶仰）；踢腿後有滑行感（蛙）；波動傳到腳（蝶）；肩旋轉帶動划手（仰） |
-| common.L4.under-pressure | common | L4 | 壓力崩潰 | 慢游技術正確但加速後崩潰；EVF 在高划頻下消失；蛙式踢腿時機在速度下跑掉；蝶式第二踢失同步 |
+| common.L4.under-pressure | common | L4 | 壓力崩潰 | 慢游技術正確但加速後崩潰；EVF 在高划頻下消失；蛙式踢腿時機在速度下跑掉；蝶式推水踢失同步 |
 | common.L5.automation | common | L5 | 自動化過渡 | 划頻提升但划距不下降（Staunton 2025）；蛙式 late kick 時機穩定；蝶式兩踢功能分化；仰式旋轉角度不因速度縮小 |
 | common.L6.stability | common | L6 | 自動化完成 | 疲勞下仍維持技術穩定性；能感知並即時修正細微偏差；SWOLF 跨距離差距極小 |
 | free.pre.resistance | free | pre | 阻力感知 | 靜止漂浮身體鬆緊有可觀察差異；推蹬後滑行距離可量測 |
@@ -704,10 +704,10 @@ L4 訊號是「加速時頭部開始輕微晃動但仍能控制」；L5 是「�
 | fly.L2.kick | fly | L2 | 踢水推進 | 浮板蝶式踢水能穩定前進；腳背有水壓感知（而非只是在拍水） |
 | fly.L2.catch | fly | L2 | 捕水感知 | 外划後停住時前臂有水壓感知（兩側對稱） |
 | fly.L3.undulation-integration | fly | L3 | 波動整合 | 胸部下壓有帶動腿踢的感知（不是腿獨立踢）；身體像「一條線」而非兩段 |
-| fly.L3.two-kick-timing | fly | L3 | 兩踢時機 | 能描述「第一踢在手入水時」；第二踢和出水有部分同步感 |
-| fly.L4.second-kick | fly | L4 | 第二踢失守 | 加速後第二踢消失；疲勞後手出水無法「飛過」水面；髖部下沉明顯 |
+| fly.L3.two-kick-timing | fly | L3 | 兩踢時機 | 能描述「入水踢在手入水時」；推水踢和出水有部分同步感 |
+| fly.L4.second-kick | fly | L4 | 推水踢失守 | 加速後推水踢消失；疲勞後手出水無法「飛過」水面；髖部下沉明顯 |
 | fly.L4.outsweep | fly | L4 | 外划過大 | 捕水感知不穩時外划幅度代償性增大；前臂感知比手掌感知更弱 |
-| fly.L5.two-kick-differentiation | fly | L5 | 兩踢功能分化 | 能區分第一踢（輕、穩、觸發）和第二踢（強、同步出水）的不同感知 |
+| fly.L5.two-kick-differentiation | fly | L5 | 兩踢功能分化 | 能區分入水踢（輕、穩、觸發）和推水踢（強、同步出水）的不同感知 |
 | fly.L5.glide-elimination | fly | L5 | 滑行相消除 | 每個 stroke cycle 的「滑行/減速期」幾乎消失——推進力連續銜接、不存在「等」的瞬間。
 L4 訊號是「能感知滑行期但無法消除」；L5 是「在標準訓練 |
 | fly.L6.chain-closure | fly | L6 | 波動鏈閉環 | 每個划手週期從胸到腳感知連貫；疲勞後仍維持兩踢時機；SWOLF 穩定 |
@@ -1117,8 +1117,8 @@ L4 訊號是「能感知滑行期但無法消除」；L5 是「在標準訓練 |
 | ID | 相位 | 分期系統 | 名稱 | 主張狀態 | 行動狀態 |
 |---|---|---|---|---|---|
 | movement.demand.fly.aerial-recovery.scapular-stability-without-body-roll | aerial-recovery | descriptive | 蝶式空中移臂的肩胛穩定需求 | partially-supported | provisional |
-| movement.demand.fly.second-kick.timing-with-arm-push | second-kick | descriptive | 蝶式第二踢與推水的時序需求 | partially-supported | provisional |
-| movement.demand.fly.first-kick.timing-and-wave-reception | first-kick | descriptive | 蝶式第一踢的時序與體波承接需求 | partially-supported | provisional |
+| movement.demand.fly.second-kick.timing-with-arm-push | second-kick | descriptive | 蝶式推水踢與推水的時序需求 | partially-supported | provisional |
+| movement.demand.fly.first-kick.timing-and-wave-reception | first-kick | descriptive | 蝶式入水踢的時序與體波承接需求 | partially-supported | provisional |
 | movement.demand.fly.entry.elevation-plane-and-contested-rotation-direction | entry | descriptive | 蝶式入水的上舉平面、旋轉基準，與旋轉方向的來源分歧 | disputed | provisional |
 | movement.demand.fly.arm-outsweep.elevation-plane-with-obligatory-external-rotation | arm-outsweep | descriptive | 蝶式外掃的上舉平面命名與必然外旋 | partially-supported | provisional |
 | movement.demand.fly.arm-catch.elbow-flexion-with-rotation-reversal | arm-catch | descriptive | 蝶式抓水的肘屈曲加深與旋轉方向反轉 | supported | provisional |
