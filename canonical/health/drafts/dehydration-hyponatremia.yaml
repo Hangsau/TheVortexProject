@@ -33,7 +33,7 @@ risk_factors:
   - { text: "僅補純水、電解質不足", grade: B }
 
 prevention:
-  - { text: "『按口渴補水(drink to thirst)』，不預防性過量補水", grade: A }
+  - { text: "一般情況『按口渴補水(drink to thirst)』，不預防性過量補水；熱環境中的兒童口渴不夠準，改成固定時間喝幾口、不硬灌", grade: A }
   - { text: "補含鈉電解質飲料取代純水", grade: B }
   - { text: "賽中監測體重(減 >3% 補水、增加則停止補水)", grade: B }
   - { text: "賽前避免 NSAIDs", grade: B }
@@ -83,8 +83,8 @@ flags:
     - "作者全名/DOI 待 W3；游泳者水中吞水對 EAH 的貢獻為推測機制，幾無量化研究"
   contested:
     - claim: "補水策略"
-      consensus_source: "『按口渴補水』為現行主流共識"
-      dissent_source: "部分早期耐力指引(pre-2010)推薦定時補水"
+      consensus_source: "一般情況按口渴補水，不喝到體重變重"
+      dissent_source: "長時間、高溫、流汗多的競技選手，近年的運動防護文件(2017、2018)仍建議按個人計畫喝；差別在對象，不是新舊"
   vintage_warning: false
 
 audit: { last_reviewed: 2026-06-20, reviewer: opus, supersedes: ~ }

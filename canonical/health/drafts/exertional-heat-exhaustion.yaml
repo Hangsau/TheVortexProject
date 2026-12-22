@@ -1,0 +1,87 @@
+id: exertional-heat-exhaustion
+zh: 運動性熱衰竭
+en: Exertional heat exhaustion
+category: D-systemic-acute
+environment: [pool, open_water]
+sport_variant: [swim, open_water_swim]
+layer: [public, clinical]
+fatal_acute: false        # 可惡化成熱中暑，不能當小事
+
+structures: [心血管系統, 體溫調節, 體液-電解質平衡]
+mechanism:
+  summary: 在熱的環境運動，血液要同時供應肌肉和皮膚散熱，加上流汗缺水與能量耗竭，血壓和心輸出撐不住，人就練不下去。核心體溫會升高，但通常低於 40°C(部分機構用 40.5°C)，沒有中樞神經異常。
+  trigger_phase: 溫水池高強度長課、悶熱室內池、戶外曝曬訓練、季初或剛到熱的地方
+  who: 未熱適應者、體能不足者、剛生病(尤其發燒或腸胃炎)者、下水前已缺水者、過重者、同日多場且恢復不足的兒少
+
+epidemiology:
+  prevalence: 泳池與開放水域都沒有可靠的發生率
+  certainty: 🔴
+  evidence_grade: Expert
+  caveat: 定義與數字主要來自陸上運動、軍隊與職場；套用到泳者是外推
+  sources:
+    - "Casa, D. J., DeMartini, J. K., Bergeron, M. F., Csillan, D., Eichner, E. R., Lopez, R. M., Ferrara, M. S., Miller, K. C., O'Connor, F., Sawka, M. N., & Yeargin, S. W. (2015). National Athletic Trainers' Association Position Statement: Exertional Heat Illnesses. Journal of Athletic Training."
+    - "Bergeron, M. F., Devore, C., & Rice, S. G. (2011). Policy statement—Climatic heat stress and exercising children and adolescents. Pediatrics."
+  source_ids: [src.pmid-26381473, src.pmid-21824876]
+
+risk_factors:
+  - { text: "環境熱、水溫高、通風差、曝曬", grade: Expert }
+  - { text: "未熱適應", grade: Expert }
+  - { text: "目前或最近生病，尤其發燒、上吐下瀉", grade: Expert }
+  - { text: "缺水、恢復時間不足、強度過高", grade: Expert }
+  - { text: "影響體溫調節的藥物(如治療注意力不足過動的藥、利尿劑)", grade: Expert }
+
+prevention:
+  - { text: "熱的日子降強度、拉長休息、縮短課", grade: Expert }
+  - { text: "約 1–2 週逐步熱適應", grade: Expert }
+  - { text: "兒少定時喝水、隨手可得，不喝過頭", grade: Expert }
+  - { text: "生病中或剛病好避開熱環境運動", grade: Expert }
+
+management:
+  red_flags:
+    - "混亂、講話不清、行為怪異、走路不穩、抽搐、昏倒 → 當熱中暑處理(見下一條)"
+    - "降溫休息 30 分鐘沒有好轉，或中途變糟 → 叫救護車"
+    - "喝了很多水、體重變重，又頭痛、嘔吐、腫脹 → 懷疑低血鈉，不要再灌水，送醫"
+  acute: "停止運動、離水、移到陰涼通風處；脫掉泳帽、防寒衣等多餘衣物；冷水噴灑或擦身加搧風；躺下、可抬高腿；人清醒且不吐才小口喝水或電解質飲料；全程有人陪。"
+  pain_rules: ~
+  rehab: ~
+  functional_progression_criteria:
+    - "症狀完全消失、補足水分、隔天沒有不適"
+  swim_modifications_in_rehab:
+    - "先回到較涼的水、較短、較低強度"
+  return_to_train: "當天不回水(美國運動防護員協會：不建議同日恢復，證據等級 C)；症狀全消後漸進恢復"
+  return_to_compete: ~
+  prognosis: "多數在降溫與休息後約 30 分鐘內明顯好轉；沒好轉要重新想診斷"
+
+population_notes:
+  age:
+    youth: "提醒喝水、排固定喝水時間；沒好轉就提早送醫"
+    adult_beginner: ~
+    masters: "慢性病或服藥者送醫門檻放低"
+  sex: ~
+  ability: ~
+  lifecycle: ~
+
+links:
+  mechanism_link: "熱衰竭、熱中暑與低血鈉的處理不同：低血鈉不能再給水；分不出來時打 119、不餵水、摸起來燙就先降溫"
+  mechanism_link_ids: [exertional-heat-stroke, dehydration-hyponatremia]
+  technical_link: ~
+  technical_link_ids: []
+  perception_link: ~
+  perception_link_ids: []
+
+references:
+  - { citation: "Casa, D. J., DeMartini, J. K., Bergeron, M. F., Csillan, D., Eichner, E. R., Lopez, R. M., Ferrara, M. S., Miller, K. C., O'Connor, F., Sawka, M. N., & Yeargin, S. W. (2015). National Athletic Trainers' Association Position Statement: Exertional Heat Illnesses. Journal of Athletic Training.", certainty: 🟢, verified: true, source_ids: [src.pmid-26381473] }
+  - { citation: "Bergeron, M. F., Devore, C., & Rice, S. G. (2011). Policy statement—Climatic heat stress and exercising children and adolescents. Pediatrics.", certainty: 🟢, verified: true, source_ids: [src.pmid-21824876] }
+  - { citation: "NHS (2026). Heat exhaustion and heatstroke.", certainty: 🟠, verified: true, source_ids: [src.nhs-heat-exhaustion-heatstroke] }
+  - { citation: "CDC/NIOSH (2026). Heat-related Illnesses.", certainty: 🟠, verified: true, source_ids: [src.cdc-niosh-heat-related-illnesses] }
+
+flags:
+  pending_verification:
+    - "泳池與開放水域的熱衰竭發生率查不到；高溫池兒童流汗量查不到"
+  contested:
+    - claim: "熱中暑的體溫線"
+      consensus_source: "看神智，不靠體溫排除；參考線用 40°C"
+      dissent_source: "美國運動防護員協會用 40.5°C"
+  vintage_warning: false
+
+audit: { last_reviewed: 2026-12-22, reviewer: opus, supersedes: ~ }

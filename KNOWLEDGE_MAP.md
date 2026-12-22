@@ -644,7 +644,7 @@
 | starts-turns.move.2 | starts-turns | 入水（出發） | 全身穿過同一個洞 |
 | starts-turns.move.3 | starts-turns | 接近轉身 | 靠計步，不靠抬頭看牆 |
 | starts-turns.move.4 | starts-turns | 觸牆推蹬 | 腳到指尖一條線彈出 |
-| starts-turns.move.5 | starts-turns | IM 轉身：背→蛙 | 觸碰觸發旋轉，三種轉法擇一 |
+| starts-turns.move.5 | starts-turns | IM 轉身：背→蛙 | 觸碰觸發旋轉，四種轉法擇一 |
 | starts-turns.move.6 | starts-turns | IM 轉身：蝶→背 | 觸牆即縮腿，折疊最短路徑 |
 | starts-turns.move.7 | starts-turns | 蛙式 Pullout | 水下單次手划＋一次蛙踢 |
 | starts-turns.move.8 | starts-turns | 開放式轉身 | 頭低貼水面，縮小半徑掉頭 |
@@ -718,7 +718,7 @@ L4 訊號是「能感知滑行期但無法消除」；L5 是「在標準訓練 |
 | breast.L3.recovery-drag | breast | L3 | 收腿阻力 | 開始感知收腿「有煞車感」；收腿路徑往外側而非正中（腳跟往外側臀部靠的意識） |
 | breast.L4.timing | breast | L4 | 手腳時序 | 加速後手腳時序跑掉（兩個推進脈衝重疊或空白過長）；速度谷值明顯加深 |
 | breast.L4.undulation | breast | L4 | 波動整合 | 能做波動蛙式但偶爾下沉（角度不穩）；Wave style 俯衝角度感知不穩 |
-| breast.L5.late-kick | breast | L5 | late kick 時機 | insweep 啟動時才踢腿（比傳統更晚）；速度谷值明顯縮小；%VDO 降低 |
+| breast.L5.late-kick | breast | L5 | late kick 時機 | 手拉完、往前送時收腿，手到位後才蹬，踢腿時機比自己原本更晚也做得到；速度谷值明顯縮小；%VDO 降低 |
 | breast.L5.undulation-stability | breast | L5 | 波動穩定 | Wave style 俯衝角度可自評（胸口下壓時機穩定）；收腿阻力與滑行感配對 |
 | breast.L6.stability | breast | L6 | 技術穩定性 | 100 m 全程游進段速度不掉；疲勞後 IVV（週期內速度波動）差距極小 |
 
@@ -843,7 +843,7 @@ L4 訊號是「能感知滑行期但無法消除」；L5 是「在標準訓練 |
 | periodization.taper.type.step | 🟢 | 階梯式（單次驟降） |
 | periodization.taper.type.fast_exponential | 🟢 | 快速指數遞減 |
 | periodization.taper.peak_window | 🟡 | 把最重要的比賽放進7–14天高表現窗。第二場主賽若隔得更久，中間不要一路休息：先恢復，再補少量賽速刺激，最後做短減量。 |
-| periodization.taper.swim | 🟢 | 沒有個人減量歷史時，直接從標準方案開始：8–14天、快速指數降量、總量少41–60%、下水次數留八成、每堂保留少量賽速。高量訓練後把降量提高到60–90%；停量後容易失速者取8天端 |
+| periodization.taper.swim | 🟢 | 沒有個人減量歷史時，直接從標準方案開始：8–14天、快速指數降量、總量少41–60%、下水次數留八成、每堂保留少量賽速。高量訓練後先把減量期拉長，不急著降更多；停量後容易失速者取8 |
 
 ### `zones.yaml` （**12 節點**）
 

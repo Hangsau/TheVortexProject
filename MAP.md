@@ -64,7 +64,7 @@
 | `development/{matrix,technical-standards}.yaml` | 391／550 | ADM 4 支柱 × 階段；22 項技術標準 |
 | `periodization/*.yaml`（7 檔） | 104–1058 | 週期化、強度區、組合設計、陸上訓練、決策 |
 | `psychology/psychology.yaml` | 3829 | 心理概念 |
-| `health/drafts/*.yaml`（48 檔）→ `health/injuries.yaml` | —／5434 | 健康傷害；**drafts 是真相源**，injuries 由 `build_injuries.py` 生成 |
+| `health/drafts/*.yaml`（50 檔）→ `health/injuries.yaml` | —／5434 | 健康傷害；**drafts 是真相源**，injuries 由 `build_injuries.py` 生成 |
 | `breathing/*.yaml`（6 檔） | 71–162 | 呼吸章：安全置頂、三條線框架、生理機制、訓練、喚醒調節 |
 | `movement/*.yaml`（4 檔＋`_index`） | 637–5029 | 動作—肌群—訓練—活動度圖譜（不用 certainty，用四軸狀態，雷 §4.6） |
 | `perception/free.yaml` | 85 | 自由式感知映射（stub） |

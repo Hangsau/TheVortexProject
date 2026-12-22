@@ -478,14 +478,14 @@ errors:
       physical_reason:
         certainty: 🔵
         text: >-
-          有效踢水需三環節連動：髖關節發力 → 膝蓋有控制地彎曲（下踢峰值約 55–75°）→ 踝關節鞭打加速。
+          有效踢水需三環節連動：髖關節發力 → 膝蓋有控制地彎曲（下踢開始前最大約 55–75°，打直算 0°，踢到最後伸直）→ 踝關節鞭打加速。
           「從腰帶動」解決環節 1，但若被解讀為「膝蓋不能動」，環節 2 消失、環節 3 無法加速，踢水變成
           整條腿擺動，效率大幅下降。
       evidence:
         - certainty: 🟠
           text: >-
             bicycle kick 的問題在膝蓋彎曲過大且主導踢水（膝先動、髖後動），而非膝蓋彎曲本身。最佳膝蓋
-            彎曲角度 55–75°（下踢峰值），低於 55° 推進不足，超過 75° 進入 bicycle kick。
+            彎曲角度 55–75°（下踢開始前的最大彎曲，教練參考值，不是門檻），低於 55° 推進不足，超過 75° 進入 bicycle kick。
           source: The Race Club — Getting the Freestyle Kick Right
           source_ids: [src.the-race-club-freestyle-kick-knee-bend]
       cross_ref: 教練說的「膝蓋鎖死」與教科書的 knee locking 意思相反、踝關節柔韌性
@@ -2633,7 +2633,7 @@ errors:
       physical_reason:
         certainty: 🔵
         text: >-
-          第二踢（Exit Kick）與 Upsweep 同步——是「雙臂加速向後向上推、通過腹部下方時」啟動，
+          第二踢（Exit Kick）與 Upsweep 同步——手划到肩膀下方時開始往下踢，手通過腹部下方時正踢到一半，手出水時踢完，
           而非等到手臂已離水。若第二踢時機太晚，手臂必須靠背部肌肉主動拉出水，既費力又破壞節律。
       evidence:
         - certainty: 🟠
@@ -2645,7 +2645,7 @@ errors:
       cross_ref: "技術分析 參3.2 第二踢；肆4 連動鏈閉環"
       cross_ref_ids: [fly.tech.8, fly.tech.10]
       correct_concept: >-
-        第二踢的正確時機是划手末段、手經過肚臍附近時啟動，目的是助推手臂越過水面完成輕鬆回臂，
+        第二踢在手划到肩膀下方時開始，手經過肚臍附近時正踢到一半，手出水時踢完，目的是助推手臂越過水面完成輕鬆回臂，
         而非等到手已出水才踢。
       perception_impact: >-
         時機偏晚的第二踢，讓學員習慣「踢腿→然後費力拉手出水」的順序感知，正確動作應該是

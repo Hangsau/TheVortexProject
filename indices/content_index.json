@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_count": 1209,
+  "record_count": 1211,
   "records": [
     {
       "id": "Bk1",
@@ -6285,7 +6285,7 @@
       "domain": "technica",
       "file": "canonical/technica/l-indicators.yaml",
       "path": "indicators[44]",
-      "title": "insweep 啟動時才踢腿（比傳統更晚）；速度谷值明顯縮小；%VDO 降低",
+      "title": "手拉完、往前送時收腿，手到位後才蹬，踢腿時機比自己原本更晚也做得到；速度谷值明顯縮小；%VDO 降低",
       "tags": {
         "certainty": [
           "🟢"
@@ -8802,7 +8802,7 @@
       "id": "diving-cervical-injury",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[37]",
+      "path": "injuries[39]",
       "title": "跳水 / 入水頸椎與脊髓損傷",
       "tags": {
         "category": [
@@ -8853,7 +8853,7 @@
       "id": "exercise-amenorrhea",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[30]",
+      "path": "injuries[32]",
       "title": "運動性月經功能障礙",
       "tags": {
         "category": [
@@ -8873,10 +8873,68 @@
       ]
     },
     {
-      "id": "exertional-sudden-cardiac-death",
+      "id": "exertional-heat-exhaustion",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
       "path": "injuries[26]",
+      "title": "運動性熱衰竭",
+      "tags": {
+        "category": [
+          "D-systemic-acute"
+        ],
+        "certainty": [
+          "🔴",
+          "🟠",
+          "🟢"
+        ]
+      },
+      "source_ids": [
+        "src.cdc-niosh-heat-related-illnesses",
+        "src.nhs-heat-exhaustion-heatstroke",
+        "src.pmid-21824876",
+        "src.pmid-26381473"
+      ],
+      "outgoing_ids": [
+        "dehydration-hyponatremia",
+        "exertional-heat-stroke"
+      ]
+    },
+    {
+      "id": "exertional-heat-stroke",
+      "domain": "health",
+      "file": "canonical/health/injuries.yaml",
+      "path": "injuries[27]",
+      "title": "運動性熱中暑",
+      "tags": {
+        "category": [
+          "D-systemic-acute"
+        ],
+        "certainty": [
+          "🟠",
+          "🟡",
+          "🟢"
+        ]
+      },
+      "source_ids": [
+        "src.cdc-niosh-heat-related-illnesses",
+        "src.nhs-heat-exhaustion-heatstroke",
+        "src.pmid-21824876",
+        "src.pmid-23891244",
+        "src.pmid-24983342",
+        "src.pmid-26381473",
+        "src.pmid-31981710",
+        "src.pmid-40783351"
+      ],
+      "outgoing_ids": [
+        "dehydration-hyponatremia",
+        "exertional-heat-exhaustion"
+      ]
+    },
+    {
+      "id": "exertional-sudden-cardiac-death",
+      "domain": "health",
+      "file": "canonical/health/injuries.yaml",
+      "path": "injuries[28]",
       "title": "運動性猝死（游泳 / 運動員）",
       "tags": {
         "category": [
@@ -8924,7 +8982,7 @@
       "id": "female-athlete-triad",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[31]",
+      "path": "injuries[33]",
       "title": "女性運動員三聯症",
       "tags": {
         "category": [
@@ -8972,7 +9030,7 @@
       "id": "flip-turn-wall-push",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[38]",
+      "path": "injuries[40]",
       "title": "轉身 / 蹬牆相關急性傷",
       "tags": {
         "category": [
@@ -12858,14 +12916,16 @@
         ],
         "certainty": [
           "🔵",
-          "🟠"
+          "🟠",
+          "🟢"
         ],
         "stroke": [
           "free"
         ]
       },
       "source_ids": [
-        "src.hall-sr-2020"
+        "src.hall-sr-2020",
+        "src.pmid-29269003"
       ],
       "outgoing_ids": [
         "free.tech.10"
@@ -12900,7 +12960,7 @@
       "id": "hypothermia-swimmers",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[27]",
+      "path": "injuries[29]",
       "title": "游泳者低體溫（開放水域）",
       "tags": {
         "category": [
@@ -12925,7 +12985,7 @@
       "id": "iron-deficiency-swimmer",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[32]",
+      "path": "injuries[34]",
       "title": "泳者鐵質缺乏（含非貧血性鐵缺）",
       "tags": {
         "category": [
@@ -16970,7 +17030,7 @@
       "id": "open-water-marine-biological-hazards",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[39]",
+      "path": "injuries[41]",
       "title": "開放水域海洋生物危害（螫刺 / 感染）",
       "tags": {
         "category": [
@@ -17841,7 +17901,7 @@
       "id": "oral-contraceptives-performance",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[33]",
+      "path": "injuries[35]",
       "title": "口服避孕藥對運動表現的影響",
       "tags": {
         "category": [
@@ -17861,7 +17921,7 @@
       "id": "osgood-schlatter",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[42]",
+      "path": "injuries[44]",
       "title": "Osgood-Schlatter 病",
       "tags": {
         "category": [
@@ -18824,7 +18884,7 @@
       "domain": "periodization",
       "file": "canonical/periodization/taper.yaml",
       "path": "swim_application",
-      "title": "沒有個人減量歷史時，直接從標準方案開始：8–14天、快速指數降量、總量少41–60%、下水次數留八成、每堂保留少量賽速。高量訓練後把降量提高到60–90%；停量後容易失速者取8天端並增加短賽速。",
+      "title": "沒有個人減量歷史時，直接從標準方案開始：8–14天、快速指數降量、總量少41–60%、下水次數留八成、每堂保留少量賽速。高量訓練後先把減量期拉長，不急著降更多；停量後容易失速者取8天端並增加短賽速。",
       "tags": {
         "certainty": [
           "🟢"
@@ -19305,7 +19365,7 @@
       "id": "poolside-slip-fall",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[40]",
+      "path": "injuries[42]",
       "title": "池畔濕滑跌倒傷",
       "tags": {
         "category": [
@@ -23011,7 +23071,7 @@
       "id": "red-s",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[34]",
+      "path": "injuries[36]",
       "title": "相對能量不足（RED-S）",
       "tags": {
         "category": [
@@ -23055,7 +23115,7 @@
       "id": "salter-harris-physeal-fracture",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[43]",
+      "path": "injuries[45]",
       "title": "Salter-Harris 生長板骨折",
       "tags": {
         "category": [
@@ -23076,7 +23136,7 @@
       "id": "scheuermann-kyphosis",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[44]",
+      "path": "injuries[46]",
       "title": "Scheuermann 病（青少年脊椎後凸）",
       "tags": {
         "category": [
@@ -23116,7 +23176,7 @@
       "id": "sever-disease",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[45]",
+      "path": "injuries[47]",
       "title": "Sever 病（跟骨骨突炎）",
       "tags": {
         "category": [
@@ -23136,7 +23196,7 @@
       "id": "shallow-water-blackout",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[28]",
+      "path": "injuries[30]",
       "title": "淺水昏迷",
       "tags": {
         "category": [
@@ -23183,7 +23243,7 @@
       "id": "sipe",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[29]",
+      "path": "injuries[31]",
       "title": "游泳誘發肺水腫",
       "tags": {
         "category": [
@@ -23251,7 +23311,7 @@
       "id": "starting-block-impact",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[41]",
+      "path": "injuries[43]",
       "title": "出發台 / 牆面 / 水面撞擊傷",
       "tags": {
         "category": [
@@ -24268,7 +24328,7 @@
       "domain": "instructional",
       "file": "canonical/instructional/technical-analysis.yaml",
       "path": "points[208]",
-      "title": "背→蛙規則：觸牆時仰臥、離牆時俯臥，旋轉在牆上完成",
+      "title": "背→蛙規則：觸牆時仰臥，離牆後第一次划手開始前轉回俯臥",
       "tags": {
         "category": [
           "stroke-cycle"
@@ -24282,7 +24342,8 @@
       },
       "source_ids": [
         "src.usa-swimming-101-6-individual-medley",
-        "src.world-aquatics-2023-swimming-technical-rules"
+        "src.world-aquatics-2023-swimming-technical-rules",
+        "src.world-aquatics-2026-competition-regulations"
       ],
       "outgoing_ids": []
     },
@@ -24313,7 +24374,7 @@
       "domain": "instructional",
       "file": "canonical/instructional/technical-analysis.yaml",
       "path": "points[209]",
-      "title": "背→蛙三種轉法比較：Crossover 推出速度最高，但 7.5m 成績無顯著差異",
+      "title": "背→蛙四種轉法比較：Crossover 推出速度最高，但 7.5m 成績無顯著差異",
       "tags": {
         "category": [
           "comparison"
@@ -24336,7 +24397,7 @@
       "domain": "instructional",
       "file": "canonical/instructional/technical-analysis.yaml",
       "path": "points[210]",
-      "title": "背→蛙三種轉法適用情境",
+      "title": "背→蛙四種轉法適用情境",
       "tags": {
         "category": [
           "comparison"
@@ -25599,7 +25660,7 @@
       "id": "stress-fracture-swimmer",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[35]",
+      "path": "injuries[37]",
       "title": "游泳員疲勞性骨折（肋骨為主）",
       "tags": {
         "category": [
@@ -25739,7 +25800,7 @@
       "id": "swimmer-low-bone-density",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[36]",
+      "path": "injuries[38]",
       "title": "游泳員低骨密度",
       "tags": {
         "category": [
@@ -27004,7 +27065,7 @@
       "id": "youth-swimmer-apophysitis",
       "domain": "health",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[46]",
+      "path": "injuries[48]",
       "title": "年輕游泳員肩/肘骨骺與骨突損傷",
       "tags": {
         "category": [

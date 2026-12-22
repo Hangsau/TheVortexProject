@@ -140,7 +140,7 @@
     {
       "id": "iron-deficiency-swimmer",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[32]"
+      "path": "injuries[34]"
     },
     {
       "id": "movement.action.hip.adduction",
@@ -150,17 +150,17 @@
     {
       "id": "open-water-marine-biological-hazards",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[39]"
+      "path": "injuries[41]"
     },
     {
       "id": "oral-contraceptives-performance",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[33]"
+      "path": "injuries[35]"
     },
     {
       "id": "osgood-schlatter",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[42]"
+      "path": "injuries[44]"
     },
     {
       "id": "periodization.dryland.caveats",
@@ -235,7 +235,7 @@
     {
       "id": "poolside-slip-fall",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[40]"
+      "path": "injuries[42]"
     },
     {
       "id": "psych.arousal",
@@ -580,7 +580,7 @@
     {
       "id": "sever-disease",
       "file": "canonical/health/injuries.yaml",
-      "path": "injuries[45]"
+      "path": "injuries[47]"
     },
     {
       "id": "shoulder-multidirectional-instability",

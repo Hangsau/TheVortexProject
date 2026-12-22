@@ -10377,6 +10377,19 @@ sources:
     retrieved_on: "2026-09-06"
     notes: "2026-09-06 由複合鍵 src.fina-sw64-usas-usms 拆出，規則原文已下載逐條核對（非二手轉述）。相關條文原文：**SW 6.2**「the normal position on the back can include a roll movement of the body up to, but not including 90 degrees from horizontal」（定義什麼還算仰臥）；**SW 7.3**（蛙式）「The elbows shall be under water except for the final stroke before the turn, during the turn and for the final stroke at the finish.」（2026-10-02 補登，條文用字經檢索與官方 2022 修法提案文件對照）；**SW 6.4**「When executing the turn there must be a touch of the wall… The swimmer must have returned to the position on the back upon leaving the wall.」（仰式→仰式的轉身，離牆時必須回到仰臥）；**SW 6.5**「Upon the finish of the race the swimmer must touch the wall while on the back.」；**SW 9.4**「Each section must be finished in accordance with the rule which applies to the stroke concerned.」。**使用邊界**：本規則書**沒有**任何一條寫「離牆時肩部須過垂直面轉向俯臥」——個人混合式背→蛙的離牆要求在 World Aquatics 體系裡是靠 SW 9.4 接 SW 6.5 推出來的（只規範觸牆），明文的離牆門檻出自 USA Swimming 101.6，見 src.usa-swimming-101-6-individual-medley。2026-03-13 版的官方 Swimming Reference Card 條號一致（6.4 列「Not on the back upon leaving the wall after the turn」、9.4 列「Finish of section not in accordance with rule of the stroke concerned」）。"
 
+  - id: src.world-aquatics-2026-competition-regulations
+    display: "World Aquatics (2026). Competition Regulations (November 2026 edition)."
+    title: "Competition Regulations"
+    type: standard
+    verification_status: verified
+    authors: ["World Aquatics"]
+    year: 2026
+    container: "World Aquatics"
+    identifier:
+      url: "https://resources.fina.org/fina/document/2026/11/26/a63658dd-6078-4ef8-ab2a-2da081347f6b/_2026-11-26_World-Aquatics_CR.pdf"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀第二部分第 6.5、7.3、9.4 條：仰轉蛙觸牆時仍須仰臥，觸牆後可用任何方式轉，離牆後第一次划手開始時身體必須俯臥。2025 年 6 月版寫的是離牆時，條文已改。國內賽會採用哪一版沒有查。"
+
   - id: src.usa-swimming-101-6-individual-medley
     display: "USA Swimming. Rule 101.6 Individual Medley (medley rules change effective 21 September 2017)."
     title: "USA Swimming Rule 101.6 – 101.7 Medley Swimming"
@@ -12003,3 +12016,111 @@ sources:
     retrieved_on: "2026-11-16"
     notes: "2026-11-16 讀全文（公開講座稿；多年訓練階段的內容轉述自 Vorontsov，屬**二手轉述**）。證據類型：專家意見加教練經驗，不是對照研究。內容含：成功教練的最適總量中有氧約 70–75%、混合有氧無氧約 25–30%、無氧糖解與非乳酸約 2–3%；另有「此階段大量的高速間歇訓練常伴隨免疫力下降與較常生病」一句；同文另一處又寫兒童對有氧與無氧刺激的反應不分化。**使用邊界**：說的是「大量」，並沒有主張歸零；不是研究。"
 
+  - id: src.pmid-29269003
+    display: "Samson, M., Monnet, T., Bernard, A., Lacouture, P., & David, L. (2018). Analysis of a swimmer's hand and forearm in impulsive start from rest using computational fluid dynamics in unsteady flow conditions. Journal of Biomechanics."
+    title: "Analysis of a swimmer's hand and forearm in impulsive start from rest using computational fluid dynamics in unsteady flow conditions"
+    type: journal-article
+    verification_status: verified
+    authors: ["Samson M", "Monnet T", "Bernard A", "Lacouture P", "David L"]
+    year: 2018
+    container: "Journal of Biomechanics"
+    identifier:
+      pmid: "29269003"
+      doi: "10.1016/j.jbiomech.2017.12.003"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀摘要。電腦模擬、從靜止起動的平移；手的力係數約為前臂兩倍。係數不是力，不能換算成推進比例；不是真人游泳量測。"
+
+  - id: src.pmid-26381473
+    display: "Casa, D. J., DeMartini, J. K., Bergeron, M. F., Csillan, D., Eichner, E. R., Lopez, R. M., Ferrara, M. S., Miller, K. C., O'Connor, F., Sawka, M. N., & Yeargin, S. W. (2015). National Athletic Trainers' Association Position Statement: Exertional Heat Illnesses. Journal of Athletic Training."
+    title: "National Athletic Trainers' Association Position Statement: Exertional Heat Illnesses"
+    type: journal-article
+    verification_status: verified
+    authors: ["Casa DJ", "DeMartini JK", "Bergeron MF", "Csillan D", "Eichner ER", "Lopez RM", "Ferrara MS", "Miller KC", "O'Connor F", "Sawka MN", "Yeargin SW"]
+    year: 2015
+    container: "Journal of Athletic Training"
+    identifier:
+      pmcid: "PMC4639891"
+      pmid: "26381473"
+      doi: "10.4085/1062-6050-50.9.07"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀全文前段（定義、辨識、處置、復練）。立場聲明；對象以陸上運動為主，套到泳者是外推。"
+
+  - id: src.pmid-21824876
+    display: "Bergeron, M. F., Devore, C., & Rice, S. G. (2011). Policy statement—Climatic heat stress and exercising children and adolescents. Pediatrics."
+    title: "Policy statement—Climatic heat stress and exercising children and adolescents"
+    type: journal-article
+    verification_status: verified
+    authors: ["Bergeron MF", "Devore C", "Rice SG"]
+    year: 2011
+    container: "Pediatrics"
+    identifier:
+      pmid: "21824876"
+      doi: "10.1542/peds.2011-1664"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀全文。美國兒科學會政策聲明；水分足夠時兒少散熱能力不比成人差。對象是熱天的陸上與戶外運動。"
+
+  - id: src.pmid-24983342
+    display: "Demartini, J. K., Casa, D. J., Stearns, R., Belval, L., Crago, A., Davis, R., & Jardine, J. (2015). Effectiveness of cold water immersion in the treatment of exertional heat stroke at the Falmouth Road Race. Medicine and Science in Sports and Exercise."
+    title: "Effectiveness of cold water immersion in the treatment of exertional heat stroke at the Falmouth Road Race"
+    type: journal-article
+    verification_status: verified
+    authors: ["Demartini JK", "Casa DJ", "Stearns R", "Belval L", "Crago A", "Davis R", "Jardine J"]
+    year: 2015
+    container: "Medicine and Science in Sports and Exercise"
+    identifier:
+      pmid: "24983342"
+      doi: "10.1249/MSS.0000000000000409"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀摘要。18 年 274 例路跑熱中暑以冷水浸泡處理，全數存活；沒有對照組，不是游泳。"
+
+  - id: src.pmid-31981710
+    display: "Douma, M. J., Aves, T., Allan, K. S., Bendall, J. C., Berry, D. C., Chang, W. T., Epstein, J., Hood, N., Singletary, E. M., Zideman, D., & Lin, S. (2020). First aid cooling techniques for heat stroke and exertional hyperthermia: A systematic review and meta-analysis. Resuscitation."
+    title: "First aid cooling techniques for heat stroke and exertional hyperthermia: A systematic review and meta-analysis"
+    type: journal-article
+    verification_status: verified
+    authors: ["Douma MJ", "Aves T", "Allan KS", "Bendall JC", "Berry DC", "Chang WT", "Epstein J", "Hood N", "Singletary EM", "Zideman D", "Lin S"]
+    year: 2020
+    container: "Resuscitation"
+    identifier:
+      pmid: "31981710"
+      doi: "10.1016/j.resuscitation.2020.01.007"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀摘要。國際復甦聯盟急救小組系統回顧；1–17°C 水浸泡比被動降溫快。"
+
+  - id: src.pmid-23891244
+    display: "Macaluso, F., Barone, R., Isaacs, A. W., Farina, F., Morici, G., & Di Felice, V. (2013). Heat stroke risk for open-water swimmers during long-distance events. Wilderness & Environmental Medicine."
+    title: "Heat stroke risk for open-water swimmers during long-distance events"
+    type: journal-article
+    verification_status: verified
+    authors: ["Macaluso F", "Barone R", "Isaacs AW", "Farina F", "Morici G", "Di Felice V"]
+    year: 2013
+    container: "Wilderness & Environmental Medicine"
+    identifier:
+      pmid: "23891244"
+      doi: "10.1016/j.wem.2013.04.008"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀摘要。回顧，主張避免在超過 33°C 的水溫比賽；不能當成 33°C 以下安全。"
+
+  - id: src.nhs-heat-exhaustion-heatstroke
+    display: "NHS (2026). Heat exhaustion and heatstroke."
+    title: "Heat exhaustion and heatstroke"
+    type: web_guide
+    verification_status: verified
+    publisher: "NHS"
+    year: 2026
+    identifier:
+      url: "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀網頁（2026-05-28 審閱版）。一般民眾指引：降溫休息 30 分鐘沒好轉就叫救護車。"
+
+  - id: src.cdc-niosh-heat-related-illnesses
+    display: "CDC/NIOSH (2026). Heat-related Illnesses."
+    title: "Heat-related Illnesses"
+    type: web_guide
+    verification_status: verified
+    publisher: "CDC/NIOSH"
+    year: 2026
+    identifier:
+      url: "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+    retrieved_on: "2026-12-22"
+    notes: "2026-12-22 讀網頁（2026-03-03 版）。職場指引；寫明熱中暑可能皮膚乾熱，也可能大量出汗。"
